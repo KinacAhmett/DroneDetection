@@ -26,12 +26,12 @@ RGB and thermal video from the Anti-UAV benchmark. The data is not included.
 
 - Scores come from the validation set. There is no separate test result.
 - One dataset and one class.
-- Adversarial patch scripts are experimental and have no reported results.
+- Adversarial patch experiments are in the Temporal-Attention branch and have no reported results.
 
 ## Credits
 
 - This work uses the Anti-UAV benchmark and was inspired by the [Anti-UAV project](https://github.com/ZhaoJ9014/Anti-UAV). `detect_tracking.py`, `detect_wrapper/` and `tracking_wrapper/` come from that project, with local changes.
-- `yolov5-evolve/` contains YOLOv5 source code by Ultralytics.
+- The hyperparameter search and the final detector use YOLOv5 and YOLO11 by Ultralytics.
 - Jiang et al., "Anti-UAV: A Large-Scale Benchmark for Vision-based UAV Tracking", IEEE T-MM 2021.
 
 The original licenses apply to the code listed above.
