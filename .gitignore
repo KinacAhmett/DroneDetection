@@ -23,3 +23,5 @@ data/
 # Misc
 allfiles*.txt
 findOe.py
+
+Anti-UAV/streamlit_env/
